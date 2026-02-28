@@ -42,4 +42,4 @@
 ## Ссылки
 
 - **GitHub**: [github.com/MAI-RWB-Tech/geo-distributed-gateway](https://github.com/MAI-RWB-Tech/geo-distributed-gateway)
-- **Команда**: [Team](Team.md)
+- **Команда**: [Команда](Команда)
